@@ -1,0 +1,806 @@
+{
+  "vegetarian": [
+    {
+      "name": "Soya chunks",
+      "protein": 52,
+      "calories": 345,
+      "cost": 60,
+      "isVeg": true,
+      "unit": "kg"
+    },
+    {
+      "name": "Paneer",
+      "protein": 18,
+      "calories": 265,
+      "cost": 400,
+      "isVeg": true,
+      "unit": "kg"
+    },
+    {
+      "name": "Tofu",
+      "protein": 8,
+      "calories": 144,
+      "cost": 200,
+      "isVeg": true,
+      "unit": "kg"
+    },
+    {
+      "name": "Tempeh",
+      "protein": 20,
+      "calories": 193,
+      "cost": 350,
+      "isVeg": true,
+      "unit": "kg"
+    },
+    {
+      "name": "Milk",
+      "protein": 3.4,
+      "calories": 60,
+      "cost": 60,
+      "isVeg": true,
+      "unit": "L"
+    },
+    {
+      "name": "Curd",
+      "protein": 3.5,
+      "calories": 98,
+      "cost": 80,
+      "isVeg": true,
+      "unit": "kg"
+    },
+    {
+      "name": "Greek yogurt",
+      "protein": 10,
+      "calories": 120,
+      "cost": 120,
+      "isVeg": true,
+      "unit": "kg"
+    },
+    {
+      "name": "Cheese",
+      "protein": 25,
+      "calories": 402,
+      "cost": 500,
+      "isVeg": true,
+      "unit": "kg"
+    },
+    {
+      "name": "Butter milk",
+      "protein": 3,
+      "calories": 40,
+      "cost": 30,
+      "isVeg": true,
+      "unit": "L"
+    },
+    {
+      "name": "Moong dal",
+      "protein": 7,
+      "calories": 105,
+      "cost": 120,
+      "isVeg": true,
+      "unit": "kg"
+    },
+    {
+      "name": "Masoor dal",
+      "protein": 9,
+      "calories": 116,
+      "cost": 100,
+      "isVeg": true,
+      "unit": "kg"
+    },
+    {
+      "name": "Toor dal",
+      "protein": 8,
+      "calories": 110,
+      "cost": 140,
+      "isVeg": true,
+      "unit": "kg"
+    },
+    {
+      "name": "Urad dal",
+      "protein": 9,
+      "calories": 116,
+      "cost": 140,
+      "isVeg": true,
+      "unit": "kg"
+    },
+    {
+      "name": "Chana dal",
+      "protein": 9,
+      "calories": 120,
+      "cost": 100,
+      "isVeg": true,
+      "unit": "kg"
+    },
+    {
+      "name": "Rajma",
+      "protein": 8,
+      "calories": 127,
+      "cost": 150,
+      "isVeg": true,
+      "unit": "kg"
+    },
+    {
+      "name": "Chickpeas",
+      "protein": 19,
+      "calories": 364,
+      "cost": 120,
+      "isVeg": true,
+      "unit": "kg"
+    },
+    {
+      "name": "Black chana",
+      "protein": 20,
+      "calories": 360,
+      "cost": 100,
+      "isVeg": true,
+      "unit": "kg"
+    },
+    {
+      "name": "Green peas",
+      "protein": 5,
+      "calories": 81,
+      "cost": 60,
+      "isVeg": true,
+      "unit": "kg"
+    },
+    {
+      "name": "Edamame",
+      "protein": 11,
+      "calories": 121,
+      "cost": 300,
+      "isVeg": true,
+      "unit": "kg"
+    },
+    {
+      "name": "Peanuts",
+      "protein": 26,
+      "calories": 567,
+      "cost": 120,
+      "isVeg": true,
+      "unit": "kg"
+    },
+    {
+      "name": "Almonds",
+      "protein": 21,
+      "calories": 579,
+      "cost": 800,
+      "isVeg": true,
+      "unit": "kg"
+    },
+    {
+      "name": "Cashews",
+      "protein": 18,
+      "calories": 553,
+      "cost": 900,
+      "isVeg": true,
+      "unit": "kg"
+    },
+    {
+      "name": "Walnuts",
+      "protein": 15,
+      "calories": 654,
+      "cost": 1000,
+      "isVeg": true,
+      "unit": "kg"
+    },
+    {
+      "name": "Pumpkin seeds",
+      "protein": 24,
+      "calories": 559,
+      "cost": 700,
+      "isVeg": true,
+      "unit": "kg"
+    },
+    {
+      "name": "Chia seeds",
+      "protein": 17,
+      "calories": 486,
+      "cost": 600,
+      "isVeg": true,
+      "unit": "kg"
+    },
+    {
+      "name": "Flax seeds",
+      "protein": 18,
+      "calories": 534,
+      "cost": 200,
+      "isVeg": true,
+      "unit": "kg"
+    },
+    {
+      "name": "Sunflower seeds",
+      "protein": 21,
+      "calories": 584,
+      "cost": 300,
+      "isVeg": true,
+      "unit": "kg"
+    },
+    {
+      "name": "Sesame seeds",
+      "protein": 18,
+      "calories": 573,
+      "cost": 250,
+      "isVeg": true,
+      "unit": "kg"
+    },
+    {
+      "name": "Oats",
+      "protein": 11,
+      "calories": 389,
+      "cost": 150,
+      "isVeg": true,
+      "unit": "kg"
+    },
+    {
+      "name": "Quinoa",
+      "protein": 4.4,
+      "calories": 120,
+      "cost": 400,
+      "isVeg": true,
+      "unit": "kg"
+    },
+    {
+      "name": "Brown rice",
+      "protein": 3.6,
+      "calories": 111,
+      "cost": 80,
+      "isVeg": true,
+      "unit": "kg"
+    },
+    {
+      "name": "White rice",
+      "protein": 2.7,
+      "calories": 130,
+      "cost": 60,
+      "isVeg": true,
+      "unit": "kg"
+    },
+    {
+      "name": "Whole wheat",
+      "protein": 13,
+      "calories": 340,
+      "cost": 40,
+      "isVeg": true,
+      "unit": "kg"
+    },
+    {
+      "name": "Ragi",
+      "protein": 7,
+      "calories": 336,
+      "cost": 50,
+      "isVeg": true,
+      "unit": "kg"
+    },
+    {
+      "name": "Bajra",
+      "protein": 11,
+      "calories": 361,
+      "cost": 60,
+      "isVeg": true,
+      "unit": "kg"
+    },
+    {
+      "name": "Jowar",
+      "protein": 10,
+      "calories": 329,
+      "cost": 50,
+      "isVeg": true,
+      "unit": "kg"
+    },
+    {
+      "name": "Broccoli",
+      "protein": 2.8,
+      "calories": 34,
+      "cost": 80,
+      "isVeg": true,
+      "unit": "kg"
+    },
+    {
+      "name": "Spinach",
+      "protein": 2.9,
+      "calories": 23,
+      "cost": 30,
+      "isVeg": true,
+      "unit": "kg"
+    },
+    {
+      "name": "Mushrooms",
+      "protein": 3,
+      "calories": 22,
+      "cost": 200,
+      "isVeg": true,
+      "unit": "kg"
+    },
+    {
+      "name": "Sweet corn",
+      "protein": 3.4,
+      "calories": 96,
+      "cost": 50,
+      "isVeg": true,
+      "unit": "kg"
+    },
+    {
+      "name": "Potato",
+      "protein": 2,
+      "calories": 77,
+      "cost": 30,
+      "isVeg": true,
+      "unit": "kg"
+    },
+    {
+      "name": "Soy milk",
+      "protein": 7,
+      "calories": 54,
+      "cost": 100,
+      "isVeg": true,
+      "unit": "L"
+    },
+    {
+      "name": "Peanut butter",
+      "protein": 26,
+      "calories": 588,
+      "cost": 300,
+      "isVeg": true,
+      "unit": "kg"
+    },
+    {
+      "name": "Nutritional yeast",
+      "protein": 50,
+      "calories": 325,
+      "cost": 800,
+      "isVeg": true,
+      "unit": "kg"
+    },
+    {
+      "name": "Seitan",
+      "protein": 21,
+      "calories": 370,
+      "cost": 500,
+      "isVeg": true,
+      "unit": "kg"
+    },
+    {
+      "name": "Sprouts (moong)",
+      "protein": 9,
+      "calories": 100,
+      "cost": 60,
+      "isVeg": true,
+      "unit": "kg"
+    },
+    {
+      "name": "Besan (gram flour)",
+      "protein": 22,
+      "calories": 387,
+      "cost": 120,
+      "isVeg": true,
+      "unit": "kg"
+    },
+    {
+      "name": "Cottage cheese",
+      "protein": 11,
+      "calories": 98,
+      "cost": 200,
+      "isVeg": true,
+      "unit": "kg"
+    },
+    {
+      "name": "Amaranth",
+      "protein": 13,
+      "calories": 371,
+      "cost": 150,
+      "isVeg": true,
+      "unit": "kg"
+    },
+    {
+      "name": "Hemp seeds",
+      "protein": 30,
+      "calories": 553,
+      "cost": 900,
+      "isVeg": true,
+      "unit": "kg"
+    }
+  ],
+  "non_vegetarian": [
+    {
+      "name": "Chicken breast",
+      "protein": 27,
+      "calories": 165,
+      "cost": 250,
+      "isVeg": false,
+      "unit": "kg"
+    },
+    {
+      "name": "Chicken thigh",
+      "protein": 24,
+      "calories": 209,
+      "cost": 220,
+      "isVeg": false,
+      "unit": "kg"
+    },
+    {
+      "name": "Egg (whole)",
+      "protein": 13,
+      "calories": 155,
+      "cost": 6,
+      "isVeg": false,
+      "unit": "egg"
+    },
+    {
+      "name": "Egg white",
+      "protein": 11,
+      "calories": 52,
+      "cost": 5,
+      "isVeg": false,
+      "unit": "egg"
+    },
+    {
+      "name": "Fish (Rohu)",
+      "protein": 20,
+      "calories": 97,
+      "cost": 200,
+      "isVeg": false,
+      "unit": "kg"
+    },
+    {
+      "name": "Fish (Salmon)",
+      "protein": 25,
+      "calories": 208,
+      "cost": 800,
+      "isVeg": false,
+      "unit": "kg"
+    },
+    {
+      "name": "Fish (Tuna)",
+      "protein": 25,
+      "calories": 132,
+      "cost": 400,
+      "isVeg": false,
+      "unit": "kg"
+    },
+    {
+      "name": "Fish (Mackerel)",
+      "protein": 19,
+      "calories": 205,
+      "cost": 300,
+      "isVeg": false,
+      "unit": "kg"
+    },
+    {
+      "name": "Fish (Sardine)",
+      "protein": 24,
+      "calories": 208,
+      "cost": 250,
+      "isVeg": false,
+      "unit": "kg"
+    },
+    {
+      "name": "Prawns",
+      "protein": 24,
+      "calories": 99,
+      "cost": 400,
+      "isVeg": false,
+      "unit": "kg"
+    },
+    {
+      "name": "Crab",
+      "protein": 19,
+      "calories": 97,
+      "cost": 500,
+      "isVeg": false,
+      "unit": "kg"
+    },
+    {
+      "name": "Mutton",
+      "protein": 25,
+      "calories": 294,
+      "cost": 700,
+      "isVeg": false,
+      "unit": "kg"
+    },
+    {
+      "name": "Beef",
+      "protein": 26,
+      "calories": 250,
+      "cost": 600,
+      "isVeg": false,
+      "unit": "kg"
+    },
+    {
+      "name": "Pork",
+      "protein": 25,
+      "calories": 242,
+      "cost": 500,
+      "isVeg": false,
+      "unit": "kg"
+    },
+    {
+      "name": "Turkey",
+      "protein": 29,
+      "calories": 189,
+      "cost": 600,
+      "isVeg": false,
+      "unit": "kg"
+    },
+    {
+      "name": "Duck meat",
+      "protein": 19,
+      "calories": 337,
+      "cost": 500,
+      "isVeg": false,
+      "unit": "kg"
+    },
+    {
+      "name": "Quail",
+      "protein": 25,
+      "calories": 227,
+      "cost": 800,
+      "isVeg": false,
+      "unit": "kg"
+    },
+    {
+      "name": "Liver (chicken)",
+      "protein": 24,
+      "calories": 119,
+      "cost": 200,
+      "isVeg": false,
+      "unit": "kg"
+    },
+    {
+      "name": "Liver (mutton)",
+      "protein": 26,
+      "calories": 135,
+      "cost": 300,
+      "isVeg": false,
+      "unit": "kg"
+    },
+    {
+      "name": "Kidney",
+      "protein": 26,
+      "calories": 103,
+      "cost": 250,
+      "isVeg": false,
+      "unit": "kg"
+    },
+    {
+      "name": "Heart",
+      "protein": 20,
+      "calories": 112,
+      "cost": 200,
+      "isVeg": false,
+      "unit": "kg"
+    },
+    {
+      "name": "Ham",
+      "protein": 18,
+      "calories": 145,
+      "cost": 400,
+      "isVeg": false,
+      "unit": "kg"
+    },
+    {
+      "name": "Sausage",
+      "protein": 12,
+      "calories": 300,
+      "cost": 350,
+      "isVeg": false,
+      "unit": "kg"
+    },
+    {
+      "name": "Bacon",
+      "protein": 37,
+      "calories": 541,
+      "cost": 500,
+      "isVeg": false,
+      "unit": "kg"
+    },
+    {
+      "name": "Chicken sausage",
+      "protein": 16,
+      "calories": 200,
+      "cost": 300,
+      "isVeg": false,
+      "unit": "kg"
+    },
+    {
+      "name": "Egg omelette",
+      "protein": 11,
+      "calories": 154,
+      "cost": 20,
+      "isVeg": false,
+      "unit": "piece"
+    },
+    {
+      "name": "Boiled egg",
+      "protein": 13,
+      "calories": 155,
+      "cost": 6,
+      "isVeg": false,
+      "unit": "egg"
+    },
+    {
+      "name": "Fried egg",
+      "protein": 14,
+      "calories": 196,
+      "cost": 10,
+      "isVeg": false,
+      "unit": "egg"
+    },
+    {
+      "name": "Chicken curry",
+      "protein": 20,
+      "calories": 240,
+      "cost": 250,
+      "isVeg": false,
+      "unit": "kg"
+    },
+    {
+      "name": "Grilled chicken",
+      "protein": 30,
+      "calories": 165,
+      "cost": 250,
+      "isVeg": false,
+      "unit": "kg"
+    },
+    {
+      "name": "Chicken tikka",
+      "protein": 28,
+      "calories": 200,
+      "cost": 300,
+      "isVeg": false,
+      "unit": "kg"
+    },
+    {
+      "name": "Fish fry",
+      "protein": 22,
+      "calories": 250,
+      "cost": 300,
+      "isVeg": false,
+      "unit": "kg"
+    },
+    {
+      "name": "Fish curry",
+      "protein": 20,
+      "calories": 180,
+      "cost": 250,
+      "isVeg": false,
+      "unit": "kg"
+    },
+    {
+      "name": "Egg curry",
+      "protein": 12,
+      "calories": 150,
+      "cost": 150,
+      "isVeg": false,
+      "unit": "kg"
+    },
+    {
+      "name": "Chicken soup",
+      "protein": 10,
+      "calories": 80,
+      "cost": 150,
+      "isVeg": false,
+      "unit": "kg"
+    },
+    {
+      "name": "Bone broth",
+      "protein": 9,
+      "calories": 40,
+      "cost": 100,
+      "isVeg": false,
+      "unit": "kg"
+    },
+    {
+      "name": "Anchovies",
+      "protein": 29,
+      "calories": 210,
+      "cost": 600,
+      "isVeg": false,
+      "unit": "kg"
+    },
+    {
+      "name": "Octopus",
+      "protein": 30,
+      "calories": 164,
+      "cost": 700,
+      "isVeg": false,
+      "unit": "kg"
+    },
+    {
+      "name": "Squid",
+      "protein": 16,
+      "calories": 92,
+      "cost": 400,
+      "isVeg": false,
+      "unit": "kg"
+    },
+    {
+      "name": "Shellfish mix",
+      "protein": 20,
+      "calories": 150,
+      "cost": 500,
+      "isVeg": false,
+      "unit": "kg"
+    },
+    {
+      "name": "Chicken wings",
+      "protein": 30,
+      "calories": 290,
+      "cost": 220,
+      "isVeg": false,
+      "unit": "kg"
+    },
+    {
+      "name": "Chicken legs",
+      "protein": 27,
+      "calories": 250,
+      "cost": 220,
+      "isVeg": false,
+      "unit": "kg"
+    },
+    {
+      "name": "Ground chicken",
+      "protein": 27,
+      "calories": 180,
+      "cost": 240,
+      "isVeg": false,
+      "unit": "kg"
+    },
+    {
+      "name": "Lean beef steak",
+      "protein": 26,
+      "calories": 250,
+      "cost": 700,
+      "isVeg": false,
+      "unit": "kg"
+    },
+    {
+      "name": "Minced meat",
+      "protein": 25,
+      "calories": 260,
+      "cost": 500,
+      "isVeg": false,
+      "unit": "kg"
+    },
+    {
+      "name": "Fish eggs (roe)",
+      "protein": 29,
+      "calories": 143,
+      "cost": 600,
+      "isVeg": false,
+      "unit": "kg"
+    },
+    {
+      "name": "Chicken nuggets",
+      "protein": 15,
+      "calories": 300,
+      "cost": 250,
+      "isVeg": false,
+      "unit": "kg"
+    },
+    {
+      "name": "Duck eggs",
+      "protein": 13,
+      "calories": 185,
+      "cost": 15,
+      "isVeg": false,
+      "unit": "egg"
+    },
+    {
+      "name": "Turkey ham",
+      "protein": 20,
+      "calories": 140,
+      "cost": 400,
+      "isVeg": false,
+      "unit": "kg"
+    },
+    {
+      "name": "Chicken shawarma",
+      "protein": 22,
+      "calories": 220,
+      "cost": 200,
+      "isVeg": false,
+      "unit": "piece"
+    }
+  ]
+}
